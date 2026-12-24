@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Anastasia Makarshina — Data Scientist</title>
+  <desc id="desc">A dark navy banner with a mint machine-learning chart motif.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10192b" />
+      <stop offset="1" stop-color="#111c31" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4" stop-opacity=".05" />
+      <stop offset="1" stop-color="#5eead4" stop-opacity=".3" />
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8ba3c7" opacity=".12" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#background)" />
+  <rect width="1200" height="320" rx="24" fill="url(#dots)" />
+  <path d="M735 0h465v320H895c-68-47-92-102-88-163 4-57-19-108-72-157Z" fill="url(#glow)" />
+  <path d="M770 240c58-20 89-99 139-95s70 78 120 59 64-77 122-94" fill="none" stroke="#5eead4" stroke-width="3" opacity=".82" />
+  <path d="M770 264c62-9 102-49 149-35s76 36 122 17 76-61 110-62" fill="none" stroke="#82aaff" stroke-width="2" opacity=".42" />
+  <g fill="#5eead4">
+    <circle cx="909" cy="145" r="5" /><circle cx="1029" cy="204" r="5" /><circle cx="1151" cy="110" r="5" />
+  </g>
+  <g fill="#d9e5f7" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="72" y="91" font-size="15" font-weight="650" letter-spacing="4" opacity=".72">DATA SCIENCE  /  MACHINE LEARNING</text>
+    <text x="68" y="166" font-size="48" font-weight="750" letter-spacing="-.8">ANASTASIA MAKARSHINA</text>
+    <text x="72" y="211" font-size="21" font-weight="450" fill="#a9bbd4">Fintech · Algorithmic trading · Applied ML</text>
+  </g>
+  <path d="M72 250h50" stroke="#5eead4" stroke-width="4" stroke-linecap="round" />
+  <text x="72" y="282" fill="#8293ad" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" letter-spacing="2">CURIOUS BY DEFAULT. PARTICULAR ABOUT THE DETAILS.</text>
+</svg>
