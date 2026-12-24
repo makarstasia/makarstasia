@@ -1,35 +1,39 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=16679f&height=70&section=header"/>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/makarstasia/makarstasia/main/assets/profile-header.svg" alt="Anastasia Makarshina — Data Scientist in fintech and algorithmic trading" width="100%" />
+</p>
 
-<div align="center">
-    <a href="https://git.io/typing-svg">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=84C2C0&center=true&vCenter=true&width=550&height=50&lines=I'm+ML+engineer!;Hello+there!;My+name+is+Stasya" alt="Typing SVG"/>
-    </a>
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/anastasia-makarshina-9a328b401/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/makarstasia?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-projects-161B22?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
-<table align="center" cellspacing="20">
-  <tr>
-    <td width="45%" align="center">
-      <img height="180" src="https://github-readme-stats.vercel.app/api?username=makarstasia&show_icons=true&theme=transparent&title_color=4BC0D9&hide_border=true&bg_color=00000000"/>
-    </td>
-    <td width="45%" align="center">
-      <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=makarstasia&layout=compact&theme=transparent&title_color=4BC0D9&hide_border=true"/>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <p align="center">
-        <a href="https://www.python.org/"><img alt="Python" height="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/></a>
-        <a href="https://pytorch.org/"><img alt="PyTorch" height="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg"/></a> 
-        <a href="https://www.tensorflow.org/"><img alt="TensorFlow" height="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg"/></a>
-        <a href="https://pandas.pydata.org/"><img alt="pandas" height="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg"/></a>  
-        <a href="https://numpy.org/"><img alt="numpy" height="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg"/></a>
-        <a href="https://matplotlib.org/"><img alt="matplotlib" height="35px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Matplotlib_icon.svg/1200px-Matplotlib_icon.svg.png"/></a> 
-        <a href="https://seaborn.pydata.org/#"><img alt="seaborn" height="35px" src="https://cdn.worldvectorlogo.com/logos/seaborn-1.svg"/></a> 
-        <a href="https://scikit-learn.org/stable/"><img alt="scikit-learn" height="35px" src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg"/></a>  
-        <a href="https://docs.ultralytics.com/"><img alt="YOLO" height="35px" src="https://assets-global.website-files.com/646dd1f1a3703e451ba81ecc/64994922cf2a6385a4bf4489_UltralyticsYOLO_mark_blue.svg"/></a>
-        <a href="https://git-scm.com/"><img alt="GIT" height="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/></a>
-        <a href="https://opencv.org/resources/media-kit/"><img alt="OpenCV" height="35px" src="https://opencv.org/wp-content/uploads/2020/07/OpenCV_logo_no_text-1.svg"/></a>
-      </p>
-    </td>
-  </tr>
-</table>
+## Hi, I'm Stasya 👋
+
+I'm a Data Scientist working in **fintech and algorithmic trading**. I like getting close to the problem, testing ideas with data, and taking ML work through its full lifecycle.
+
+### A few things I've built
+
+| | Project | What it is |
+| --- | --- | --- |
+| 🩻 | [Foot X-ray analysis](https://github.com/makarstasia/MY_ML_PROJECTS/blob/main/PESPLANUS/PESPLANUS.md) | Deep learning for flatfoot assessment from X-ray images. |
+| 💬 | [YouTube comment toxicity](https://github.com/makarstasia/TRUE_CRIME_COMMENTS) · [write-up](https://habr.com/ru/articles/830100/) | An NLP project exploring negative comments on true-crime videos. |
+| 🎓 | [ML in healthcare](https://github.com/makarstasia/Course_of_lectures) | Course materials, notebooks, and practical ML examples. |
+
+### Tools I reach for
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+  <img alt="scikit--learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=makarstasia&show_icons=true&hide_border=true&bg_color=00000000&title_color=5EEAD4&icon_color=5EEAD4&text_color=C9D1D9" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=makarstasia&layout=compact&hide_border=true&bg_color=00000000&title_color=5EEAD4&text_color=C9D1D9" alt="Most used languages" />
+</p>
+
+<p align="center"><sub>Curious by default. Particular about the details. Always learning.</sub></p>
